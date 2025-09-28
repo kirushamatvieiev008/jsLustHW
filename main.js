@@ -28,27 +28,15 @@ nextBtn.addEventListener("click", (event) => {
     counter = 0;
   }
   counter += 1;
+  // console.log(counter);
+  
 });
+// console.log(counter);
+
+
 
 previousBtn.addEventListener("click", (event) => {
-    // // counter -= 2;
-    // const liAcc = document.querySelector(`.liPhoto${counter - 2}`);
-    // const liPrevious = document.querySelector(`.liPhoto${counter + 1}`);
-    
-    // if (counter === 0) {
-    //     counter = 5;
-    //     gallery.firstElementChild.style.display = "none";
-    //     liAcc.style.display = 'block';
-    // } else if (counter < 5) {
-    //     liAcc.style.display = 'block';
-    //     liPrevious.style.display = 'none';
-    //     counter += 1;
-    // }
-    
-    // console.log(counter);
-    
-    // liAcc.style.display = 'block';
-    // liPrevious.style.display = 'none';
+  
 
 });
 
